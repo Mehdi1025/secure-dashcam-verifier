@@ -1,0 +1,6 @@
+/* Styles globaux pour l'application Dashcam */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
